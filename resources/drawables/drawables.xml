@@ -1,0 +1,5 @@
+<resources>
+    <bitmap id="LauncherIcon" filename="launcher.png"/>
+    <bitmap id="Background" filename="background.png" dithering="none" automaticPalette="true"/>
+    <bitmap id="Emblem" filename="emblem.png" dithering="none" automaticPalette="true"/>
+</resources>
